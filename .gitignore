@@ -1,0 +1,16 @@
+.vs/
+x64/
+Debug/
+Release/
+*.obj
+*.pdb
+*.ilk
+*.log
+*.tlog
+*.exe
+*.dll
+# assets（ビルドに含めてるなら除外）
+*.png
+*.wav
+*.ttf
+*.json
